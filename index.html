@@ -1,156 +1,115 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DA LAB - AR Shoot</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DA LAB creates custom 3D prints, architectural models, digital 3D models and fabricated objects for homeowners, students and small businesses in Sydney.">
+  <meta name="theme-color" content="#101114">
+  <meta property="og:title" content="DA LAB | 3D Printing & Architectural Models">
+  <meta property="og:description" content="Plans, parts, gifts and more. Custom 3D printing and modelling in Sydney.">
+  <meta property="og:image" content="Showcase_00.png">
+  <meta property="og:url" content="https://dalab.com.au/">
+  <title>DA LAB | 3D Printing & Architectural Models</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <img src="logo.png" alt="DA LAB Logo" class="logo">
-            <div class="top-roadmap">
-                <div class="top-roadmap-step">
-                    <div class="step-info">
-                        <span class="step-label">Step 1</span>
-                        <a href="#download" class="step-text">Download the free app</a>
-                    </div>
-                </div>
-                <span class="step-connector"></span>
-                <div class="top-roadmap-step">
-                    <div class="step-info">
-                        <span class="step-label">Step 2</span>
-                        <a href="#viewer-section" class="step-text">Get your blaster</a>
-                    </div>
-                </div>
-                <span class="step-connector"></span>
-                <div class="top-roadmap-step active">
-                    <div class="step-info">
-                        <span class="step-label">Step 3</span>
-                        <a href="#videos" class="step-text">Play AR Shoot!</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="DA LAB home"><img src="logo.png" alt="DA LAB logo"><span>DA LAB</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a class="nav-cta" href="#contact">Free quote</a>
+      </nav>
+    </div>
+  </header>
 
-    <section id="viewer-section">
-        <div id="viewer-container"></div>
-        <div class="viewer-inner">
-            <div class="viewer-overlay">
-                <h2>The Blaster</h2>
-                <p>Drag to orbit</p>
-                <div class="color-picker">
-                    <button class="color-btn" data-color="0x555555" style="background:#555555" title="Dark Gray"></button>
-                    <button class="color-btn" data-color="0x1a1a2e" style="background:#1a1a2e" title="Black"></button>
-                    <button class="color-btn" data-color="0xc0392b" style="background:#c0392b" title="Red"></button>
-                    <button class="color-btn" data-color="0x2980b9" style="background:#2980b9" title="Blue"></button>
-                    <button class="color-btn" data-color="0x27ae60" style="background:#27ae60" title="Green"></button>
-                    <button class="color-btn" data-color="0xf39c12" style="background:#f39c12" title="Gold"></button>
-                    <button class="color-btn" data-color="0x8e44ad" style="background:#8e44ad" title="Purple"></button>
-                    <button class="color-btn" data-color="0xecf0f1" style="background:#ecf0f1; border:1px solid #ccc" title="White"></button>
-                </div>
-            </div>
-            <div class="viewer-overlay-right">
-                <div class="blaster-actions">
-                    <div class="blaster-action-item" id="buy-blaster">
-                        <a href="https://dalabdesign.etsy.com/au/listing/4471303019/ar-shoot-toy-gun-phone-mount-fully-3d" class="blaster-btn buy-btn">Buy Blaster</a>
-                        <span class="action-desc">Ready-made, shipped to you</span>
-                    </div>
-                    <div class="blaster-action-item">
-                        <a href="https://dalabdesign.etsy.com/au/listing/4471248244/ar-shoot-toy-gun-phone-mount-3d" class="blaster-btn print-btn">3D Print</a>
-                        <span class="action-desc">Download & print yourself</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <main id="main">
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="Showcase_00.png" aria-label="DA LAB project showcase">
+        <source src="showcase_video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Design • Model • Make</p>
+        <h1>Ideas made <span>tangible.</span></h1>
+        <p class="hero-copy">Custom 3D printing, architectural models and digital 3D modelling for homeowners, students, individuals and small businesses.</p>
+        <div class="hero-actions"><a class="button primary" href="#contact">Request a free quote</a><a class="button ghost" href="#work">Explore our work</a></div>
+        <div class="trust-row"><span>Made to order</span><span>One-off jobs welcome</span><span>Sydney</span></div>
+      </div>
+      <a class="scroll-cue" href="#services" aria-label="Scroll to services">Scroll <span>↓</span></a>
     </section>
 
-    <main>
-        <section class="hero">
-            <h2>AR Shoot</h2>
-            <p class="tagline">Step into the future of gaming. Aim, shoot, and dominate in augmented reality — right from your phone.</p>
-        </section>
+    <section class="section intro" id="services">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">What we do</p><h2>From sketch to finished object.</h2><p>Professional modelling and fabrication, scaled to suit your project.</p></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><span class="number">01</span><h3>3D Printing</h3><p>Made-to-order prototypes, replacement parts, organisers, signs, gifts and prints from your own STL file.</p></article>
+          <article class="service-card reveal"><span class="number">02</span><h3>Architectural Models</h3><p>House, granny flat, extension, site, presentation and student architecture models with clear physical detail.</p></article>
+          <article class="service-card reveal"><span class="number">03</span><h3>Digital 3D Modelling</h3><p>Accurate digital models developed from plans, photographs, measurements or sketches for design and making.</p></article>
+          <article class="service-card reveal"><span class="number">04</span><h3>Design & Fabrication</h3><p>Practical design development and fabrication support for custom objects, display pieces and small-batch ideas.</p></article>
+        </div>
+      </div>
+    </section>
 
-        <section class="features">
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🔫</div>
-                    <h3>3D Printed Blaster</h3>
-                    <p>Mount your phone on a real 3D printed blaster toy gun. Landscape mode, crosshair locked — you're ready for battle.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💀</div>
-                    <h3>Enemies in Your World</h3>
-                    <p>Skeletons spawn in your real environment. They scream, chase you, and bite. Move around — they will follow.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💥</div>
-                    <h3>Explosive Combat</h3>
-                    <p>Shoot enemies before they reach you. Watch them explode with particle effects and satisfying sound. Every shot counts.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⏱️</div>
-                    <h3>Strategic Reload</h3>
-                    <p>Your shotgun needs time to reload. Time your shots carefully — reload timing matches enemy spawn rate. It's never too easy.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">❤️</div>
-                    <h3>Survive or Die</h3>
-                    <p>Every bite drains your health. When the red line hits zero — game over. How long can you survive?</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌍</div>
-                    <h3>True AR Experience</h3>
-                    <p>No virtual rooms. Your living room, backyard, or office becomes the battlefield. Augmented reality at its finest.</p>
-                </div>
-            </div>
-        </section>
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading split reveal"><div><p class="eyebrow">Selected work</p><h2>Built with precision.<br>Finished with care.</h2></div><p>Explore a selection of physical models, custom prints, digital work and fabricated details.</p></div>
+        <div class="gallery" aria-label="DA LAB project gallery">
+          <figure class="gallery-item wide reveal"><img src="Showcase_00.png" alt="DA LAB custom modelling project" loading="lazy"><figcaption><span>Architectural modelling</span><b>Detailed presentation work</b></figcaption></figure>
+          <figure class="gallery-item tall reveal"><img src="Showcase_01.png" alt="DA LAB 3D printed project" loading="lazy"><figcaption><span>3D printing</span><b>Custom made objects</b></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="Showcase_02.JPG" alt="Physical model by DA LAB" loading="lazy"><figcaption><span>Physical modelling</span><b>Craft and accuracy</b></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="Showcase_03.JPG" alt="Fabricated project by DA LAB" loading="lazy"><figcaption><span>Fabrication</span><b>Made to specification</b></figcaption></figure>
+          <figure class="gallery-item wide reveal"><img src="Showcase_04.png" alt="Digital modelling project by DA LAB" loading="lazy"><figcaption><span>Digital modelling</span><b>From concept to geometry</b></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="Showcase_05.png" alt="Custom design project by DA LAB" loading="lazy"><figcaption><span>Design</span><b>Purposeful solutions</b></figcaption></figure>
+          <figure class="gallery-item tall reveal"><img src="Showcase_06.png" alt="Architectural project detail by DA LAB" loading="lazy"><figcaption><span>Model detail</span><b>Clear at every scale</b></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="Showcase_07.png" alt="Custom printed item by DA LAB" loading="lazy"><figcaption><span>Custom print</span><b>One-off ideas welcome</b></figcaption></figure>
+          <figure class="gallery-item wide reveal"><img src="Showcase_08.png" alt="DA LAB showcase project" loading="lazy"><figcaption><span>DA LAB</span><b>Designed and made locally</b></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="Showcase_11.png" alt="Finished DA LAB project" loading="lazy"><figcaption><span>Finished work</span><b>Ready to share</b></figcaption></figure>
+        </div>
+      </div>
+    </section>
 
-        <section class="videos" id="videos">
-            <h2>See It in Action</h2>
-            <div class="video-grid">
-                <div class="video-card featured">
-                    <iframe src="https://www.youtube.com/embed/-4up_yhq-Hw" title="How to Mount & Play" frameborder="0" allowfullscreen></iframe>
-                    <p class="video-caption">How to Mount & Play</p>
-                </div>
-                <div class="video-card">
-                    <iframe src="https://www.youtube.com/embed/NIFq08GboBw" title="Gameplay - Environment 1" frameborder="0" allowfullscreen></iframe>
-                    <p class="video-caption">Gameplay Example</p>
-                </div>
-                <div class="video-card">
-                    <iframe src="https://www.youtube.com/embed/kWH9EVHzk0E" title="Gameplay - Environment 2" frameborder="0" allowfullscreen></iframe>
-                    <p class="video-caption">Gameplay Example</p>
-                </div>
-            </div>
-        </section>
+    <section class="section process" id="process">
+      <div class="container"><div class="section-heading reveal"><p class="eyebrow">Simple process</p><h2>Making your idea straightforward.</h2></div>
+        <ol class="process-list">
+          <li class="reveal"><span>01</span><div><h3>Send your idea</h3><p>Email your plans, photos, sketches, dimensions or STL file.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Review & quote</h3><p>We clarify the scope, material, size, colour, finish and timing, then provide a free quote.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Model & make</h3><p>Your project is digitally prepared, checked and produced with attention to detail.</p></div></li>
+          <li class="reveal"><span>04</span><div><h3>Collect or receive</h3><p>Local pickup is available in Engadine or Sydney CBD. Postage is available.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-        <section class="download" id="download">
-            <h2>Download Now</h2>
-            <div class="store-links">
-                <a href="https://apps.apple.com/app/ar-shoot/id6760336204" class="store-badge">
-                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-                </a>
-                <span class="store-badge disabled">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
-                    <span class="coming-soon">Coming Soon</span>
-                </span>
-            </div>
-        </section>
-    </main>
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal"><img src="Showcase_11.png" alt="DA LAB modelling and fabrication work" loading="lazy"><div class="image-label">Sydney • Australia</div></div>
+        <div class="about-copy reveal"><p class="eyebrow">About DA LAB</p><h2>Professional modelling for projects of every size.</h2><p>DA LAB combines architectural thinking, digital 3D modelling, physical model-making and 3D printing to turn concepts into clear, useful and beautifully made outcomes.</p><p>Whether you need a miniature property keepsake, a replacement plastic part, a student model, a prototype or help developing a custom idea, small and one-off projects are welcome.</p><ul class="tick-list"><li>Custom sizes and colours</li><li>Practical, affordable solutions</li><li>Clear communication from quote to completion</li></ul></div>
+      </div>
+    </section>
 
-    <footer>
-        <p>&copy; 2024 DA LAB. All rights reserved.</p>
-        <p>Email: <a href="mailto:info@dalab.com.au">info@dalab.com.au</a></p>
-        <p>Location: Engadine, NSW, 2233, Australia</p>
-        <p>ABN: 20 156 708 390</p>
-    </footer>
+    <section class="section possibilities">
+      <div class="container"><p class="eyebrow reveal">What can we make?</p><div class="marquee" aria-label="Products and project types"><div>House models <i>•</i> Site models <i>•</i> Student models <i>•</i> Replacement parts <i>•</i> Tool holders <i>•</i> Phone stands <i>•</i> House numbers <i>•</i> Name plaques <i>•</i> Personalised gifts <i>•</i> Hobby items <i>•</i></div></div></div>
+    </section>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
-    <script src="viewer.js"></script>
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal"><p class="eyebrow">Start a project</p><h2>Have an idea?<br>Let’s make it real.</h2><p>Send your plans, photos, sketches or STL file for a free quote. Include the approximate size, quantity, preferred colour and required date if known.</p><a class="email-link" href="mailto:info@dalab.com.au?subject=DA%20LAB%20Quote%20Request">info@dalab.com.au <span>↗</span></a></div>
+        <form class="contact-card reveal" action="mailto:info@dalab.com.au" method="post" enctype="text/plain">
+          <div class="field-row"><label>Name<input name="Name" type="text" autocomplete="name" required></label><label>Email<input name="Email" type="email" autocomplete="email" required></label></div>
+          <label>What can we help you make?<select name="Service"><option>3D printing</option><option>Architectural model</option><option>Digital 3D model</option><option>Design or fabrication</option><option>Something else</option></select></label>
+          <label>Project details<textarea name="Project details" rows="5" placeholder="Tell us about the item, size, quantity, colour and timing..."></textarea></label>
+          <button class="button primary" type="submit">Prepare email enquiry <span>→</span></button><small>This opens your email app. Attach plans, photos or STL files there.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand footer-brand" href="#top"><img src="logo.png" alt=""><span>DA LAB</span></a><p>Custom 3D printing, architectural models and digital modelling in Sydney.</p><div class="socials"><a href="https://www.linkedin.com/company/dalabcom/?viewAsMember=true" target="_blank" rel="noopener" aria-label="DA LAB on LinkedIn">LinkedIn ↗</a><a href="https://www.facebook.com/share/1ACVbbE6ju/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="DA LAB on Facebook">Facebook ↗</a><a href="https://www.tiktok.com/@da.lab61" target="_blank" rel="noopener" aria-label="DA LAB on TikTok">TikTok ↗</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> DA LAB. All rights reserved.</span><span>ABN 20 156 708 390</span><a href="mailto:info@dalab.com.au">info@dalab.com.au</a></div>
+  </footer>
 </body>
 </html>
