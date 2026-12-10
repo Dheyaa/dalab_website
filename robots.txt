@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://dalab.com.au/sitemap.xml
